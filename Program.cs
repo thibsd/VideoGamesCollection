@@ -14,6 +14,14 @@ class Program
 {
     static void Main(string[] args)
     {
+        string[] gameTitles = { "Ninesols", "Mina", "Sekiro", "Beamgdrive"};
+        int[] minutesPlayed = { 3024, 2060, 136, 278 };
+
+        for (int i = 0; i < gameTitles.Length; i++)
+        {
+            Console.Writeline((i+1).ToString() + ". " + gameTitles[i] + " - "
+            + minutesPlayed[i].ToString() + "min jouées" );
         
+        }
     }
 }
